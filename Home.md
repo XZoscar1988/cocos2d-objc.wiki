@@ -5,3 +5,5 @@ Welcome to the cocos2d-objc wiki!
 * SpriteBuilder [http://www.spritebuilder.com](http://www.spritebuilder.com)
 
 [https://my.oschina.net/wealpan/blog/204346](https://my.oschina.net/wealpan/blog/204346)
+
+* 源码 [http://code1.okbase.net/codefile/CCDirectorIOS.m_2014111127852_35.htm](http://code1.okbase.net/codefile/CCDirectorIOS.m_2014111127852_35.htm)
